@@ -1,0 +1,4 @@
+model,pool,n,floor,miss_a0_1,feasible_a0_1,miss_a0_2,feasible_a0_2,floor_val_images
+y11s,test_only,123,0.088,0.0954,0.452,0.1894,1.0,0.0831
+y11n,test_only,123,0.1026,0.1052,0.239,0.1901,1.0,0.0782
+stainaug,test_only,123,0.0985,0.1023,0.286,0.1896,1.0,0.0735

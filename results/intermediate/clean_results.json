@@ -1,0 +1,302 @@
+{
+ "baseline": {
+  "Microscope-1_npos": 473,
+  "Microscope-1_nneg": 1,
+  "Microscope-1_auroc": null,
+  "Microscope-1_src_a0.05": 0.4164904862579281,
+  "Microscope-1_tgt_a0.05": [
+   0.047229580573951435,
+   0.002207505518763797,
+   0.141280353200883
+  ],
+  "Microscope-1_src_a0.1": 0.5243128964059197,
+  "Microscope-1_tgt_a0.1": [
+   0.0944083885209713,
+   0.01545253863134658,
+   0.22086092715231778
+  ],
+  "Microscope-2_npos": 589,
+  "Microscope-2_nneg": 37,
+  "Microscope-2_auroc": 0.9166016610838342,
+  "Microscope-2_src_a0.05": 0.5076400679117148,
+  "Microscope-2_tgt_a0.05": [
+   0.04920210896309315,
+   0.0,
+   0.13884007029876977
+  ],
+  "Microscope-2_src_a0.1": 0.599320882852292,
+  "Microscope-2_tgt_a0.1": [
+   0.0953725834797891,
+   0.014059753954305799,
+   0.21968365553602812
+  ],
+  "Microscope-3_npos": 993,
+  "Microscope-3_nneg": 50,
+  "Microscope-3_auroc": 0.8308056394763343,
+  "Microscope-3_src_a0.05": 0.3474320241691843,
+  "Microscope-3_tgt_a0.05": [
+   0.049525179856115105,
+   0.0020554984583761563,
+   0.15010277492291876
+  ],
+  "Microscope-3_sel_a0.05": {
+   "miss": 0.0486,
+   "fp": 0.0469,
+   "refer_pos": 0.202,
+   "refer_neg": 0.9166,
+   "pos_auto": 0.7494,
+   "neg_auto": 0.0365
+  },
+  "Microscope-3_single_a0.05": [
+   0.9511490236382322,
+   0.03766
+  ],
+  "Microscope-3_src_a0.1": 0.5649546827794562,
+  "Microscope-3_tgt_a0.1": [
+   0.09952209660842755,
+   0.019527235354573486,
+   0.22512846865364847
+  ],
+  "Microscope-3_sel_a0.1": {
+   "miss": 0.0942,
+   "fp": 0.0943,
+   "refer_pos": 0.1384,
+   "refer_neg": 0.7657,
+   "pos_auto": 0.7673,
+   "neg_auto": 0.1399
+  },
+  "Microscope-3_single_a0.1": [
+   0.9029712230215827,
+   0.15422
+  ],
+  "Microscope-2_sel_a0.05": {
+   "miss": 0.0467,
+   "fp": 0.0486,
+   "refer_pos": 0.237,
+   "refer_neg": 0.5739,
+   "pos_auto": 0.7163,
+   "neg_auto": 0.3775
+  },
+  "Microscope-2_single_a0.05": [
+   0.9524393673110721,
+   0.37905405405405407
+  ],
+  "Microscope-2_sel_a0.1": {
+   "miss": 0.0974,
+   "fp": 0.0901,
+   "refer_pos": 0.1373,
+   "refer_neg": 0.3006,
+   "pos_auto": 0.7653,
+   "neg_auto": 0.6093
+  },
+  "Microscope-2_single_a0.1": [
+   0.9073057996485061,
+   0.5964594594594596
+  ],
+  "Microscope-1_qgate": [
+   0.654,
+   0.589,
+   0.573
+  ],
+  "Microscope-2_qgate": [
+   0.408,
+   0.62,
+   0.444
+  ],
+  "Microscope-3_qgate": [
+   0.801,
+   0.953,
+   0.978
+  ]
+ },
+ "stainaug": {
+  "Microscope-1_npos": 473,
+  "Microscope-1_nneg": 1,
+  "Microscope-1_auroc": null,
+  "Microscope-1_src_a0.05": 0.38266384778012685,
+  "Microscope-1_tgt_a0.05": [
+   0.045653421633554084,
+   0.002207505518763797,
+   0.1391832229580573
+  ],
+  "Microscope-1_src_a0.1": 0.6109936575052854,
+  "Microscope-1_tgt_a0.1": [
+   0.09347240618101546,
+   0.01545253863134658,
+   0.22075055187637968
+  ],
+  "Microscope-2_npos": 589,
+  "Microscope-2_nneg": 37,
+  "Microscope-2_auroc": 0.9470013307025191,
+  "Microscope-2_src_a0.05": 0.3701188455008489,
+  "Microscope-2_tgt_a0.05": [
+   0.04410017574692443,
+   0.0,
+   0.13541300527240765
+  ],
+  "Microscope-2_src_a0.1": 0.5246179966044142,
+  "Microscope-2_tgt_a0.1": [
+   0.09369947275922673,
+   0.015817223198594025,
+   0.2179261862917399
+  ],
+  "Microscope-3_npos": 993,
+  "Microscope-3_nneg": 50,
+  "Microscope-3_auroc": 0.4490835850956697,
+  "Microscope-3_src_a0.05": 0.19838872104733132,
+  "Microscope-3_tgt_a0.05": [
+   0.05087975334018499,
+   0.0020554984583761563,
+   0.1459403905447071
+  ],
+  "Microscope-3_sel_a0.05": {
+   "miss": 0.0481,
+   "fp": 0.0488,
+   "refer_pos": 0.7077,
+   "refer_neg": 0.9511,
+   "pos_auto": 0.2442,
+   "neg_auto": 0.0
+  },
+  "Microscope-3_single_a0.05": [
+   0.9525354573484069,
+   2e-05
+  ],
+  "Microscope-3_src_a0.1": 0.3021148036253776,
+  "Microscope-3_tgt_a0.1": [
+   0.09924665981500513,
+   0.018448098663926004,
+   0.22949640287769757
+  ],
+  "Microscope-3_sel_a0.1": {
+   "miss": 0.0945,
+   "fp": 0.095,
+   "refer_pos": 0.607,
+   "refer_neg": 0.9046,
+   "pos_auto": 0.2985,
+   "neg_auto": 0.0003
+  },
+  "Microscope-3_single_a0.1": [
+   0.9028756423432683,
+   0.00092
+  ],
+  "Microscope-2_sel_a0.05": {
+   "miss": 0.0458,
+   "fp": 0.0494,
+   "refer_pos": 0.1481,
+   "refer_neg": 0.4983,
+   "pos_auto": 0.8061,
+   "neg_auto": 0.4523
+  },
+  "Microscope-2_single_a0.05": [
+   0.9549086115992971,
+   0.45235135135135135
+  ],
+  "Microscope-2_sel_a0.1": {
+   "miss": 0.0968,
+   "fp": 0.0824,
+   "refer_pos": 0.0663,
+   "refer_neg": 0.1953,
+   "pos_auto": 0.8369,
+   "neg_auto": 0.7223
+  },
+  "Microscope-2_single_a0.1": [
+   0.9071300527240773,
+   0.7139729729729729
+  ]
+ },
+ "y11s1280": {
+  "Microscope-1_npos": 473,
+  "Microscope-1_nneg": 1,
+  "Microscope-1_auroc": null,
+  "Microscope-1_src_a0.05": 0.17970401691331925,
+  "Microscope-1_tgt_a0.05": [
+   0.04624061810154525,
+   0.0,
+   0.1434878587196468
+  ],
+  "Microscope-1_src_a0.1": 0.25158562367864695,
+  "Microscope-1_tgt_a0.1": [
+   0.09572847682119207,
+   0.01545253863134658,
+   0.2185430463576159
+  ],
+  "Microscope-2_npos": 589,
+  "Microscope-2_nneg": 37,
+  "Microscope-2_auroc": 0.9348873491488092,
+  "Microscope-2_src_a0.05": 0.3565365025466893,
+  "Microscope-2_tgt_a0.05": [
+   0.04605272407732865,
+   0.0,
+   0.13884007029876977
+  ],
+  "Microscope-2_src_a0.1": 0.45840407470288624,
+  "Microscope-2_tgt_a0.1": [
+   0.0950017574692443,
+   0.015817223198594025,
+   0.21616871704745166
+  ],
+  "Microscope-3_npos": 993,
+  "Microscope-3_nneg": 50,
+  "Microscope-3_auroc": 0.9319838872104733,
+  "Microscope-3_src_a0.05": 0.29103726082578046,
+  "Microscope-3_tgt_a0.05": [
+   0.05217574511819116,
+   0.0020554984583761563,
+   0.15210688591983557
+  ],
+  "Microscope-3_sel_a0.05": {
+   "miss": 0.048,
+   "fp": 0.0462,
+   "refer_pos": 0.1631,
+   "refer_neg": 0.6038,
+   "pos_auto": 0.7889,
+   "neg_auto": 0.3499
+  },
+  "Microscope-3_single_a0.05": [
+   0.9493679342240493,
+   0.36460000000000004
+  ],
+  "Microscope-3_src_a0.1": 0.38972809667673713,
+  "Microscope-3_tgt_a0.1": [
+   0.10147070914696814,
+   0.018499486125385406,
+   0.2312435765673176
+  ],
+  "Microscope-3_sel_a0.1": {
+   "miss": 0.0948,
+   "fp": 0.0834,
+   "refer_pos": 0.0664,
+   "refer_neg": 0.2707,
+   "pos_auto": 0.8388,
+   "neg_auto": 0.6459
+  },
+  "Microscope-3_single_a0.1": [
+   0.90216443987667,
+   0.65646
+  ],
+  "Microscope-2_sel_a0.05": {
+   "miss": 0.0463,
+   "fp": 0.0455,
+   "refer_pos": 0.3286,
+   "refer_neg": 0.4862,
+   "pos_auto": 0.625,
+   "neg_auto": 0.4683
+  },
+  "Microscope-2_single_a0.05": [
+   0.9535536028119508,
+   0.4742972972972973
+  ],
+  "Microscope-2_sel_a0.1": {
+   "miss": 0.0964,
+   "fp": 0.0902,
+   "refer_pos": 0.1432,
+   "refer_neg": 0.177,
+   "pos_auto": 0.7604,
+   "neg_auto": 0.7328
+  },
+  "Microscope-2_single_a0.1": [
+   0.9041493848857645,
+   0.7362702702702705
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+  "_baseline": {
+    "AP50_from_new_csv": 0.705,
+    "AP50_model_val": 0.697
+  },
+  "_stainaug": {
+    "AP50_from_new_csv": 0.714,
+    "AP50_model_val": 0.699
+  },
+  "_y11s1280": {
+    "AP50_from_new_csv": 0.718,
+    "AP50_model_val": 0.703
+  }
+}

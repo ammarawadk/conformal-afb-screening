@@ -1,0 +1,6 @@
+path: ./data_clean/yolo_mendeley   # images: copy the Mendeley JPEGs listed in data/splits/split_dedup.csv here
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: bacillus

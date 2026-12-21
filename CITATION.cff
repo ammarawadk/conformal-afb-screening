@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Image-Level Selective Screening for Acid-Fast Bacilli with Conformal Sensitivity Guarantees under Microscope Shift"
+authors:
+  - family-names: Kazm
+    given-names: Ammar A.
+    affiliation: "Computer Department, College of Education for Pure Sciences, Wasit University, Alkut, Iraq"
+    email: aawaad@uowasit.edu.iq
+license: MIT
+date-released: 2026-12-21

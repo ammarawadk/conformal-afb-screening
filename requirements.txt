@@ -1,0 +1,8 @@
+ultralytics==8.4.248
+torch>=2.0
+numpy
+pandas
+scipy
+scikit-learn==1.7.2
+pillow
+matplotlib
