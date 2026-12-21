@@ -1,11 +1,29 @@
 cff-version: 1.2.0
-message: "If you use this code or data, please cite the paper."
+message: "If you use this code or data, please cite it as below."
+type: software
 title: "Image-Level Selective Screening for Acid-Fast Bacilli with Conformal Sensitivity Guarantees under Microscope Shift"
 authors:
   - family-names: Kazm
     given-names: Ammar A.
     affiliation: "Computer Department, College of Education for Pure Sciences, Wasit University, Alkut, Iraq"
     email: aawaad@uowasit.edu.iq
+version: 1.0.0
+doi: 10.5281/zenodo.25506067
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25506067
+    description: "Zenodo archive of release v1.0.0"
+  - type: doi
+    value: 10.5281/zenodo.25506066
+    description: "Zenodo concept DOI (all versions)"
+repository-code: "https://github.com/ammarawadk/conformal-afb-screening"
+url: "https://github.com/ammarawadk/conformal-afb-screening"
 license: MIT
 date-released: 2026-12-21
-doi: 10.5281/zenodo.25506067
+keywords:
+  - conformal prediction
+  - acid-fast bacilli
+  - tuberculosis
+  - Ziehl-Neelsen
+  - domain shift
+  - YOLO

@@ -1,5 +1,6 @@
-https://doi.org/10.5281/zenodo.25506067
 # Image-level selective screening for acid-fast bacilli with conformal sensitivity guarantees under microscope shift
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25506067.svg)](https://doi.org/10.5281/zenodo.25506067)
 
 Code, data splits, per-image scores and trained weights for the paper
 
@@ -98,4 +99,8 @@ Code in this repository: MIT (see `LICENSE`). The Mendeley ZN dataset is release
 
 ## Citation
 
-See `CITATION.cff`.
+The code, splits and scores (release v1.0.0) are archived on Zenodo:
+
+> Kazm AA. *Image-Level Selective Screening for Acid-Fast Bacilli with Conformal Sensitivity Guarantees under Microscope Shift* (code and data), v1.0.0. Zenodo; 2026. https://doi.org/10.5281/zenodo.25506067
+
+To cite all versions, use the concept DOI https://doi.org/10.5281/zenodo.25506066. Machine-readable metadata are in `CITATION.cff`.
