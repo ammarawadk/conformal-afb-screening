@@ -1,3 +1,4 @@
+https://doi.org/10.5281/zenodo.25506067
 # Image-level selective screening for acid-fast bacilli with conformal sensitivity guarantees under microscope shift
 
 Code, data splits, per-image scores and trained weights for the paper
